@@ -1,0 +1,2 @@
+CREATE SCHEMA `gaesenak` DEFAULT CHARACTER SET utf8 ;
+
