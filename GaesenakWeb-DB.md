@@ -1,5 +1,8 @@
-CREATE SCHEMA `gaesenak` DEFAULT CHARACTER SET utf8 ;
+
 ```
+CREATE SCHEMA `gaesenak` DEFAULT CHARACTER SET utf8 ;
+
+
 -- -----------------------------------------------------
 -- table `gaesenak`.`user`
 -- -----------------------------------------------------
