@@ -1,5 +1,5 @@
 CREATE SCHEMA `gaesenak` DEFAULT CHARACTER SET utf8 ;
-
+```
 -- -----------------------------------------------------
 -- table `gaesenak`.`user`
 -- -----------------------------------------------------
@@ -18,3 +18,4 @@ CREATE TABLE `gaesenak`.`User` (
 ENGINE = InnoDB
 DEFAULT CHARACTER SET = utf8
 COMMENT = '회원 목록';
+```
